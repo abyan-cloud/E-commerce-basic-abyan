@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>cart</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#5569d7] font-sans">
+
+ <!-- Header -->
+  <header class="bg-[#495dc9] p-4">
+  <div class="container mx-auto flex items-center justify-between">
+    
+    <!-- Kiri: Logo -->
+    <h1 class="text-xl font-bold">Local Shoes</h1>
+
+    <!-- Tengah: Navigasi -->
+    <nav class="flex space-x-6">
+      <a href="homepage.html" class="hover:underline font-semibold">Home</a>
+      <a href="#" class="hover:underline font-semibold">Shop</a>
+      <a href="#" class="hover:underline font-semibold">Latest</a>
+      <a href="#" class="hover:underline font-semibold">About Us</a>
+    </nav>
+
+    <div class="flex items-center space-x-4 text-white">
+      <div class="relative">
+        <a href="profile.html"><img src="/image/Group.png" alt="profile" class="h-5 w-5"></a>
+      </div>
+    <div class="flex items-center space-x-4 text-white">
+      <div class="relative">
+        <img src="/image/mingcute_notification-line.png" alt="Notification" class="h-5 w-5">
+        <span class="absolute -top-1 -right-1 bg-red-500 text-xs w-4 h-4 rounded-full flex items-center justify-center">2</span>
+      </div>
+    </div>
+   </div>
+</header>
+
+ <!-- Main Content -->
+<main class="container mx-auto p-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+  <!-- Cart Items -->
+  <div id="cart-container" class="space-y-4"></div>
+
+  <!-- Order Summary -->
+  <div class="bg-white p-6 rounded shadow space-y-4">
+    <h2 class="text-xl font-bold">Order Summary</h2>
+    <div class="flex justify-between">
+      <span>Subtotal</span>
+      <span id="subtotal-amount">$0.00</span>
+    </div>
+    <div class="flex justify-between">
+      <span>V.A.T (11%)</span>
+      <span id="vat-amount">$0.00</span>
+    </div>
+    <div class="flex justify-between font-bold border-t pt-2">
+      <span>Total</span>
+      <span id="total-amount">$0.00</span>
+    </div>
+    <button id="checkout-btn" class="w-full bg-[#bfcbe5] text-black font-semibold py-2 rounded mt-4">
+      Proceed To Checkout
+    </button>
+  </div>
+</main>
+        <script src="checkout.js"></script>
+        <script src="cart.js"></script>
+</body>
+</html>
